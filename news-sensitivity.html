@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BGMI Best Settings - Redkite Esports</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Oswald:wght@700&display=swap" rel="stylesheet">
+    
+    <style>
+        :root { --primary-red: #e62117; --dark-bg: #0b0b0b; --card-bg: #161616; --text-gray: #bbb; }
+        
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Poppins', sans-serif; background-color: var(--dark-bg); color: white; line-height: 1.6; }
+        .container { max-width: 900px; margin: 0 auto; padding: 0 20px; }
+        
+        /* Navbar */
+        .navbar { background: rgba(0,0,0,0.95); padding: 20px 0; border-bottom: 1px solid #222; position: sticky; top: 0; z-index: 1000; }
+        .nav-container { display: flex; justify-content: space-between; align-items: center; max-width: 1200px; margin: 0 auto; padding: 0 20px; }
+        .logo { font-family: 'Oswald', sans-serif; font-size: 1.5rem; text-decoration: none; color: white; }
+        .red-text { color: var(--primary-red); }
+        .nav-links a { text-decoration: none; color: white; font-weight: 600; font-size: 0.85rem; border: 1px solid var(--primary-red); padding: 8px 15px; border-radius: 5px; transition: 0.3s; }
+        .nav-links a:hover { background: var(--primary-red); }
+
+        /* Article Content */
+        .article-header { padding: 60px 0 30px; text-align: center; }
+        .category-tag { background: var(--primary-red); padding: 4px 12px; border-radius: 4px; font-size: 0.75rem; font-weight: bold; }
+        .article-title { font-family: 'Oswald', sans-serif; font-size: 2.5rem; margin: 15px 0; line-height: 1.2; text-transform: uppercase; }
+        .article-hero-img img { width: 100%; border-radius: 12px; border: 1px solid #333; margin-bottom: 30px; }
+        .intro-text { font-size: 1.1rem; color: #ccc; margin-bottom: 30px; border-left: 4px solid var(--primary-red); padding-left: 20px; font-style: italic; }
+        
+        .section-sub-title { font-family: 'Oswald', sans-serif; font-size: 1.6rem; margin: 35px 0 15px; color: white; text-transform: uppercase; }
+        .pro-list { list-style: none; margin-bottom: 25px; }
+        .pro-list li { background: var(--card-bg); margin-bottom: 8px; padding: 12px 15px; border-radius: 6px; border-left: 3px solid #333; }
+        .pro-list li strong { color: var(--primary-red); }
+
+        /* Stats Grid & Table */
+        .stats-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 15px; margin: 25px 0; }
+        .stat-item { background: var(--card-bg); padding: 15px; border-radius: 8px; text-align: center; border: 1px solid #222; }
+        .stat-item span { display: block; font-family: 'Oswald', sans-serif; color: var(--primary-red); font-size: 1.3rem; }
+
+        .table-wrapper { overflow-x: auto; margin: 25px 0; }
+        .settings-table { width: 100%; border-collapse: collapse; background: var(--card-bg); border-radius: 8px; overflow: hidden; font-size: 0.9rem; }
+        .settings-table th { background: var(--primary-red); color: white; padding: 12px; text-align: left; font-family: 'Oswald', sans-serif; }
+        .settings-table td { padding: 12px; border-bottom: 1px solid #222; color: #ddd; }
+
+        /* More News Section (Recommended Posts) */
+        .more-articles { margin-top: 60px; padding-top: 40px; border-top: 1px solid #222; }
+        .more-title { font-family: 'Oswald', sans-serif; font-size: 1.8rem; margin-bottom: 25px; text-align: center; }
+        
+        .more-articles-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; }
+        
+        .mini-news-card { background: var(--card-bg); display: flex; align-items: center; gap: 15px; padding: 12px; border-radius: 10px; border: 1px solid #222; transition: 0.3s; text-decoration: none; color: white; }
+        .mini-news-card:hover { border-color: var(--primary-red); transform: translateY(-3px); background: #1a1a1a; }
+        
+        .mini-img { width: 90px; height: 70px; flex-shrink: 0; }
+        .mini-img img { width: 100%; height: 100%; object-fit: cover; border-radius: 6px; }
+        
+        .mini-info { flex-grow: 1; }
+        .mini-info h4 { font-family: 'Oswald', sans-serif; font-size: 0.9rem; margin-bottom: 4px; line-height: 1.2; }
+        .mini-info p { font-size: 0.75rem; color: #888; margin-bottom: 6px; }
+        .mini-read-btn { font-size: 0.75rem; color: var(--primary-red); font-weight: bold; text-transform: uppercase; }
+
+        /* Footer */
+        .copyright-bar { text-align: center; padding: 40px 0; background: #000; font-size: 0.8rem; margin-top: 60px; }
+
+        @media (max-width: 600px) {
+            .article-title { font-size: 1.8rem; }
+            .more-articles-grid { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+<nav class="navbar">
+    <div class="nav-container">
+        <a href="index.html" class="logo">REDKITE <span class="red-text">ESPORTS</span></a>
+        <div class="nav-links">
+            <a href="index.html">Back to Home</a>
+        </div>
+    </div>
+</nav>
+
+<div class="container">
+    <article class="news-article-page">
+        <header class="article-header">
+            <span class="category-tag">Pro Guide 2026</span>
+            <h1 class="article-title">BEST BGMI SENSITIVITY & GRAPHICS SETTINGS <br><span class="red-text">FOR GAMEPLAY IMPROVEMENT</span></h1>
+            <p style="color:#666; font-size:0.8rem;">Published: March 14, 2026 | Redkite Esports</p>
+        </header>
+
+        <div class="article-hero-img">
+            <img src="images/SENSITIVITY.jpg" alt="BGMI Settings">
+        </div>
+
+        <div class="article-content">
+            <p class="intro-text">Ek professional Esports player ke liye sahi settings sirf preference nahi, balki jeet aur haar ke beech ka farq hoti hain. Agar aap BGMI mein recoil control nahi kar pa rahe ya close-range mein frame drops face kar rahe hain, toh ye article aapke liye hai.</p>
+
+            <h2 class="section-sub-title">1. GRAPHICS: PERFORMANCE OVER VISUALS</h2>
+            <ul class="pro-list">
+                <li><strong>Graphics: Smooth</strong> - Max FPS aur lag-free game ke liye.</li>
+                <li><strong>Frame Rate: Extreme / 90 FPS</strong> - Fast reactions ke liye.</li>
+                <li><strong>Style: Colorful</strong> - Clear spotting ke liye.</li>
+                <li><strong>Anti-Aliasing: Close</strong> - Phone heating aur lag fix ke liye.</li>
+            </ul>
+
+            <h2 class="section-sub-title">2. CAMERA FREE LOOK</h2>
+            <div class="stats-grid">
+                <div class="stat-item"><span>120%</span> 3rd Person</div>
+                <div class="stat-item"><span>100%</span> 1st Person</div>
+                <div class="stat-item"><span>120%</span> Parachuting</div>
+            </div>
+
+            <h2 class="section-sub-title">3 & 4. CAMERA & ADS</h2>
+            <div class="table-wrapper">
+                <table class="settings-table">
+                    <thead>
+                        <tr>
+                            <th>Scope</th>
+                            <th>Camera (Non-Firing)</th>
+                            <th>ADS (Firing)</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>No Scope</td><td>120-130%</td><td>120%</td></tr>
+                        <tr><td>Red Dot</td><td>50-60%</td><td>60%</td></tr>
+                        <tr><td>3x Scope</td><td>20-25%</td><td>30%</td></tr>
+                        <tr><td>4x Scope</td><td>15-18%</td><td>25%</td></tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <h2 class="section-sub-title">5. GYROSCOPE</h2>
+            <ul class="pro-list">
+                <li>3rd Person No Scope: <strong>300-400%</strong></li>
+                <li>Red Dot, Holo: <strong>300-400%</strong></li>
+                <li>3x Scope: <strong>220-250%</strong></li>
+            </ul>
+        </div>
+    </article>
+
+    <section class="more-articles">
+        <h3 class="more-title">READ <span class="red-text">MORE</span> NEWS</h3>
+        <div class="more-articles-grid">
+            
+            <a href="news-dominator.html" class="mini-news-card">
+                <div class="mini-img">
+                    <img src="images/DOMINATOR.jpg" alt="Dominator Guide">
+                </div>
+                <div class="mini-info">
+                    <h4>HOW TO MASTER ACE DOMINATOR</h4>
+                    <p>Rank push strategy aur survival tips...</p>
+                    <span class="mini-read-btn">Read Now</span>
+                </div>
+            </a>
+
+            <a href="#" class="mini-news-card">
+                <div class="mini-img">
+                    <img src="images/REDKITE.jpg" alt="Roster News">
+                </div>
+                <div class="mini-info">
+                    <h4>NEW ROSTER ANNOUNCEMENT</h4>
+                    <p>Meet the new warriors of Redkite...</p>
+                    <span class="mini-read-btn">Read Now</span>
+                </div>
+            </a>
+
+        </div>
+    </section>
+</div>
+
+<footer class="copyright-bar">
+    <p><span class="red-text">REDKITE ESPORTS </span> &copy; 2026.
